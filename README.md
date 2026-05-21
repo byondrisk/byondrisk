@@ -1,5 +1,6 @@
-## Hi there 👋
+## Literally Me.
 
+Yellow! I'm byondrisk, the wits behind this profile. I'm heavy on web designing, and browse this site for neat projects a mac user usually gets rid of by default.
 <!--
 **byondrisk/byondrisk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
